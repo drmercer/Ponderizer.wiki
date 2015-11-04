@@ -1,4 +1,4 @@
-This is the beginnings of a help directory for Ponderizer users. If you don't see an answer to your question here, simply scroll to the bottom and click the link to write the developer an email.
+This is the beginnings of a help directory for Ponderizer users. If you don't see an answer to your question here, simply click the link at the bottom to write the developer an email.
 
 ### Please select a help topic:
 
