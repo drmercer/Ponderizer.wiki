@@ -1,0 +1,1 @@
+To change the scripture in a home screen widget, simply tap the scripture reference at the top of the widget and then tap "Change Scripture". Voila!
